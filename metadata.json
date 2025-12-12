@@ -1,0 +1,8 @@
+{
+  "name": "FunSwap Pro",
+  "description": "AI-powered photo and video face swapper with advanced face detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
